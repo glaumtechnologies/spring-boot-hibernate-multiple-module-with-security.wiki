@@ -1,0 +1,1 @@
+This projects contains Spring boot, Spring security login and logout, Thymleaf Integration, Multiple view resolvers, Hibernate integartion, Maven multiple modules. http://www.glaum.in
